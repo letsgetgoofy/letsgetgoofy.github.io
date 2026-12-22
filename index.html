@@ -273,6 +273,12 @@
     }
     .merch-card:hover { transform: rotate(-1.5deg) scale(1.03); border-style: solid; }
     .merch-icon { font-size: 3rem; margin-bottom: 14px; }
+    .merch-card .merch-img {
+      width: 100%; aspect-ratio: 4/5; object-fit: cover;
+      border-radius: 12px; margin-bottom: 16px;
+      border: 3px solid var(--cream);
+      background: #fff;
+    }
     .merch-card h3 { color: var(--cyan); margin-bottom: 8px; font-size: 1.25rem; }
     .merch-card p { font-weight: 600; opacity: .85; font-size: .95rem; }
     .coming {
@@ -494,13 +500,13 @@
     </p>
     <div class="merch-grid">
       <a class="merch-card" href="https://letsgetgoofy-shop.fourthwall.com/products/goofygang-pull-over-hoodies" target="_blank" rel="noopener">
-        <div class="merch-icon">👕</div>
+        <img class="merch-img" src="assets/hoodie-goofygang.png" alt="GoofyGang pull-over hoodie" />
         <h3>GoofyGang Hoodie</h3>
         <p>Pull-over hoodie repping the gang.</p>
         <span class="shop-now">Shop Now</span>
       </a>
       <a class="merch-card" href="https://letsgetgoofy-shop.fourthwall.com/products/lets-get-goofy-pull-over-hoody" target="_blank" rel="noopener">
-        <div class="merch-icon">👕</div>
+        <img class="merch-img" src="assets/hoodie-lgg.png" alt="Let's Get Goofy pull-over hoody" />
         <h3>Let's Get Goofy Hoody</h3>
         <p>The signature pull-over hoody.</p>
         <span class="shop-now">Shop Now</span>
